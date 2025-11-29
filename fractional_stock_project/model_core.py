@@ -155,6 +155,12 @@ def run_pipeline(ticker='AAPL', csv_path=None, d=0.4, lookback=30, epochs=20, sa
     # get true prices for same window
     true_prices = close.loc[test_dates].values
 
+
+
+
+
+    
+
     # metrics
     mse = mean_squared_error(true_prices, reconstructed)
     mape = mean_absolute_percentage_error(true_prices, reconstructed)
